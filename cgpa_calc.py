@@ -1,1 +1,1 @@
-cgpa calculator
+print('cpga calculator module')
